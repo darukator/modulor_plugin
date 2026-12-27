@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><title>Modulor</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--lg:url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfNCIgZGF0YS1uYW1lPSJMYXllciA0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAuMCAyNDEuNjMxMDQgODQxLjkyIDExMS45NzUzNiI+CiAgPHBhdGggZD0iTTExMS40NCwyNDEuODh2MTExLjQ0aC05LjI0YzAtMTEuMTMtOS4wMi0yMC4xNy0yMC4xNi0yMC4xN3MtMjAuMTYsOS4wNC0yMC4xNiwyMC4xN2gtMTIuNmMwLTExLjEzLTkuMDItMjAuMTctMjAuMTUtMjAuMTdzLTIwLjE3LDkuMDQtMjAuMTcsMjAuMTdIMHYtMTExLjQ0aDM1LjU1YzAsMTEuMTMsOS4wMywyMC4xNywyMC4xNywyMC4xN3MyMC4xNy05LjA0LDIwLjE3LTIwLjE3SDExMS40NFoiLz4KICA8cGF0aCBkPSJNMTIxLjc0LDI0MS44OHYxMTEuNDRoMTExLjQ0di0xMTEuNDRIMTIxLjc0Wk0xNzcuNDYsMzE3Ljc3Yy0xMS4xMywwLTIwLjE1LTkuMDQtMjAuMTUtMjAuMTdzOS4wMi0yMC4xNywyMC4xNS0yMC4xNywyMC4xNyw5LjA0LDIwLjE3LDIwLjE3UzE4OC42LDMxNy43NywxNzcuNDYsMzE3Ljc3WiIvPgogIDxwYXRoIGQ9Ik0zMzQuNzcsMjQxLjg4aC05MS4yOHYxMTEuNDRoOTEuMjhjMC0xMS4xMyw5LjAzLTIwLjE3LDIwLjE2LTIwLjE3di03MS4xQzM0My44LDI2Mi4wNSwzMzQuNzcsMjUzLjAxLDMzNC43NywyNDEuODhaTTI5OS4yMSwzMTcuNzdjLTExLjEzLDAtMjAuMTYtOS4wNC0yMC4xNi0yMC4xN3M5LjAzLTIwLjE3LDIwLjE2LTIwLjE3LDIwLjE3LDkuMDQsMjAuMTcsMjAuMTdTMzEwLjM1LDMxNy43NywyOTkuMjEsMzE3Ljc3WiIvPgogIDxwYXRoIGQ9Ik04NDEuOTIsMjc3LjQzdi0zNS41NWgtMTExLjQ0djExMS40NGgzNS41NWMwLTExLjEzLDkuMDQtMjAuMTcsMjAuMTctMjAuMTdzMjAuMTcsOS4wNCwyMC4xNywyMC4xN2gzNS41NXYtMzUuNTVjLTExLjEzLDAtMjAuMTctOS4wNC0yMC4xNy0yMC4xN1M4MzAuNzksMjc3LjQzLDg0MS45MiwyNzcuNDNaTTc4Ni4yLDMxNy43N2MtMTEuMTMsMC0yMC4xNy05LjA0LTIwLjE3LTIwLjE3czkuMDQtMjAuMTcsMjAuMTctMjAuMTcsMjAuMTcsOS4wNCwyMC4xNywyMC4xN1M3OTcuMzMsMzE3Ljc3LDc4Ni4yLDMxNy43N1oiLz4KICA8cGF0aCBkPSJNNDc2LjY3LDI0MS44OHYxMTEuNDRoLTExMS40NHYtMTExLjQ0aDM1LjU3YzAsMTEuMTMsOS4wMiwyMC4xNywyMC4xNSwyMC4xN3MyMC4xNy05LjA0LDIwLjE3LTIwLjE3SDQ3Ni42N1oiLz4KICA8cGF0aCBkPSJNNTk4LjQzLDI2Mi4wNXY5MS4yN2gtMTExLjQ0di0xMTEuNDRoOTEuMjdDNTc4LjI2LDI1My4wMSw1ODcuMjksMjYyLjA1LDU5OC40MywyNjIuMDVaIi8+CiAgPHBhdGggZD0iTTYwOC43NCwyNDEuODh2MTExLjQ0aDExMS40NHYtMTExLjQ0SDYwOC43NFpNNjY0LjQ2LDMxNy43N2MtMTEuMTQsMC0yMC4xNy05LjA0LTIwLjE3LTIwLjE3czkuMDMtMjAuMTcsMjAuMTctMjAuMTcsMjAuMTUsOS4wNCwyMC4xNSwyMC4xN1M2NzUuNTksMzE3Ljc3LDY2NC40NiwzMTcuNzdaIi8+Cjwvc3ZnPg==)}
+.i-refresh{-webkit-mask-image:url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OTYuMDYgNDcyLjQ0Ij4KICA8ZGVmcz4KICAgIDxzdHlsZT4KICAgICAgLmNscy0xIHsKICAgICAgICBmaWxsOiBub25lOwogICAgICAgIHN0cm9rZTogIzAwMDsKICAgICAgICBzdHJva2UtbGluZWNhcDogcm91bmQ7CiAgICAgICAgc3Ryb2tlLWxpbmVqb2luOiByb3VuZDsKICAgICAgICBzdHJva2Utd2lkdGg6IDQ3LjI0cHg7CiAgICAgIH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgogIDxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTQ3Mi40NCwxODguOThzLTQ3LjM2LTY0LjUzLTg1Ljg0LTEwMy4wNGMtMzguNDctMzguNS05MS42NS02Mi4zMi0xNTAuMzgtNjIuMzItMTE3LjQxLDAtMjEyLjYsOTUuMTktMjEyLjYsMjEyLjZzOTUuMTksMjEyLjYsMjEyLjYsMjEyLjZjOTYuOTIsMCwxNzguNy02NC44NiwyMDQuMjktMTUzLjU0TTQ3Mi40NCwxODguOThWNDcuMjRNNDcyLjQ0LDE4OC45OGgtMTQxLjczIi8+Cjwvc3ZnPg==)}
+.i-eyeon{-webkit-mask-image:url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIuMzIgMzc3Ljk1Ij4KICA8ZGVmcz4KICAgIDxzdHlsZT4KICAgICAgLmNscy0xIHsKICAgICAgICBmaWxsOiBub25lOwogICAgICAgIHN0cm9rZTogIzAwMDsKICAgICAgICBzdHJva2UtbGluZWNhcDogcm91bmQ7CiAgICAgICAgc3Ryb2tlLWxpbmVqb2luOiByb3VuZDsKICAgICAgICBzdHJva2Utd2lkdGg6IDQ3LjI0cHg7CiAgICAgIH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgogIDxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTI5Ljg2LDIwNS44MmMtMy4yMi01LjA5LTQuODMtNy42NC01LjczLTExLjU3LS42OC0yLjk1LS42OC03LjYsMC0xMC41NS45LTMuOTMsMi41MS02LjQ4LDUuNzMtMTEuNTdDNTYuNDQsMTMwLjA0LDEzNS41NywyMy42MiwyNTYuMTYsMjMuNjJzMTk5LjcyLDEwNi40MiwyMjYuMzEsMTQ4LjUxYzMuMjEsNS4wOSw0LjgyLDcuNjQsNS43MiwxMS41Ny42OCwyLjk1LjY4LDcuNiwwLDEwLjU1LS45LDMuOTMtMi41MSw2LjQ4LTUuNzIsMTEuNTctMjYuNTksNDIuMS0xMDUuNzIsMTQ4LjUxLTIyNi4zMSwxNDguNTFTNTYuNDQsMjQ3LjkyLDI5Ljg2LDIwNS44MloiLz4KICA8cGF0aCBjbGFzcz0iY2xzLTEiIGQ9Ik0yNTYuMTYsMjU5Ljg0YzM5LjE0LDAsNzAuODctMzEuNzIsNzAuODctNzAuODZzLTMxLjczLTcwLjg3LTcwLjg3LTcwLjg3LTcwLjg3LDMxLjczLTcwLjg3LDcwLjg3UzIxNy4wMiwyNTkuODQsMjU2LjE2LDI1OS44NFoiLz4KPC9zdmc+)}
+.i-eyeoff{-webkit-mask-image:url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIuMzIgNDcyLjQ0Ij4KICA8ZGVmcz4KICAgIDxzdHlsZT4KICAgICAgLmNscy0xIHsKICAgICAgICBmaWxsOiBub25lOwogICAgICAgIHN0cm9rZTogIzAwMDsKICAgICAgICBzdHJva2UtbGluZWNhcDogcm91bmQ7CiAgICAgICAgc3Ryb2tlLWxpbmVqb2luOiByb3VuZDsKICAgICAgICBzdHJva2Utd2lkdGg6IDQ3LjI0cHg7CiAgICAgIH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgogIDxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTIyNi40Niw3My4wNWM5LjYtMS40MiwxOS41LTIuMTgsMjkuNy0yLjE4LDEyMC41OSwwLDE5OS43MiwxMDYuNDEsMjI2LjMxLDE0OC41LDMuMjEsNS4xLDQuODIsNy42NCw1LjcyLDExLjU4LjY4LDIuOTUuNjgsNy42LDAsMTAuNTUtLjksMy45My0yLjUyLDYuNS01Ljc2LDExLjYyLTcuMDgsMTEuMjEtMTcuODgsMjYuOTctMzIuMTksNDQuMDZNMTMxLjUzLDExMS4zOGMtNTEuMDcsMzQuNjQtODUuNzUsODIuNzgtMTAxLjY1LDEwNy45Ni0zLjIzLDUuMTEtNC44NSw3LjY3LTUuNzUsMTEuNi0uNjgsMi45NS0uNjgsNy42LDAsMTAuNTYuOSwzLjkzLDIuNTEsNi40Nyw1LjczLDExLjU3LDI2LjU4LDQyLjA5LDEwNS43MSwxNDguNSwyMjYuMywxNDguNSw0OC42MiwwLDkwLjUxLTE3LjMsMTI0LjkyLTQwLjcxTTQzLjU2LDIzLjYybDQyNS4yLDQyNS4yTTIwNi4wNSwxODYuMTFjLTEyLjgyLDEyLjgzLTIwLjc1LDMwLjU0LTIwLjc1LDUwLjExLDAsMzkuMTQsMzEuNzIsNzAuODcsNzAuODYsNzAuODcsMTkuNTcsMCwzNy4yOS03Ljk0LDUwLjExLTIwLjc2Ii8+Cjwvc3ZnPg==)}
+.i-pts{-webkit-mask-image:url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNzcuOTUgOTQuNDkiPgogIDxkZWZzPgogICAgPHN0eWxlPgogICAgICAuY2xzLTEgewogICAgICAgIGZpbGw6IG5vbmU7CiAgICAgICAgc3Ryb2tlOiAjMDAwOwogICAgICAgIHN0cm9rZS1saW5lY2FwOiByb3VuZDsKICAgICAgICBzdHJva2UtbGluZWpvaW46IHJvdW5kOwogICAgICAgIHN0cm9rZS13aWR0aDogNDcuMjRweDsKICAgICAgfQogICAgPC9zdHlsZT4KICA8L2RlZnM+CiAgPHBhdGggY2xhc3M9ImNscy0xIiBkPSJNMTg4Ljk4LDcwLjg3Yy0xMy4wNSwwLTIzLjYzLTEwLjU4LTIzLjYzLTIzLjYzczEwLjU4LTIzLjYyLDIzLjYzLTIzLjYyLDIzLjYyLDEwLjU4LDIzLjYyLDIzLjYyUzIwMi4wMiw3MC44NywxODguOTgsNzAuODdaTTMzMC43MSw3MC44N2MtMTMuMDUsMC0yMy42Mi0xMC41OC0yMy42Mi0yMy42M3MxMC41Ny0yMy42MiwyMy42Mi0yMy42MiwyMy42MiwxMC41OCwyMy42MiwyMy42MlMzNDMuNzUsNzAuODcsMzMwLjcxLDcwLjg3Wk00Ny4yNCw3MC44N2MtMTMuMDQsMC0yMy42Mi0xMC41OC0yMy42Mi0yMy42M3MxMC41OC0yMy42MiwyMy42Mi0yMy42MiwyMy42MywxMC41OCwyMy42MywyMy42MlM2MC4yOSw3MC44Nyw0Ny4yNCw3MC44N1oiLz4KPC9zdmc+)}
+.i-plus{-webkit-mask-image:url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyODEuMjkgMjgxLjI5Ij4KICA8ZGVmcz4KICAgIDxzdHlsZT4KICAgICAgLmNscy0xIHsKICAgICAgICBmaWxsOiBub25lOwogICAgICAgIHN0cm9rZTogIzAwMDsKICAgICAgICBzdHJva2UtbGluZWNhcDogcm91bmQ7CiAgICAgICAgc3Ryb2tlLWxpbmVqb2luOiByb3VuZDsKICAgICAgICBzdHJva2Utd2lkdGg6IDQ3LjI0cHg7CiAgICAgIH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgogIDxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTE0MC42NSwyMy42MnYyMzQuMDVNMjMuNjIsMTQwLjY1aDIzNC4wNSIvPgo8L3N2Zz4=)}
+.i-minus{-webkit-mask-image:url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjAgMCAzNzcuOTUgMzc3Ljk1Ij4KICA8IS0tIEdlbmVyYXRvcjogQWRvYmUgSWxsdXN0cmF0b3IgMzEuMC4xLCBTVkcgRXhwb3J0IFBsdWctSW4gLiBTVkcgVmVyc2lvbjogMi4xLjUgQnVpbGQgOCkgIC0tPgogIDxkZWZzPgogICAgPHN0eWxlPgogICAgICAuc3QwIHsKICAgICAgICBmaWxsOiBub25lOwogICAgICAgIHN0cm9rZTogIzAwMDsKICAgICAgICBzdHJva2UtbGluZWNhcDogcm91bmQ7CiAgICAgICAgc3Ryb2tlLWxpbmVqb2luOiByb3VuZDsKICAgICAgICBzdHJva2Utd2lkdGg6IDQ3LjI0cHg7CiAgICAgIH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgogIDxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik03MS45NSwxODguOThoMjM0LjA1Ii8+Cjwvc3ZnPg==)}
+:root{--bg:#090909;--p:#121212;--p2:#1c1c1c;--ln:#2c2c2c;--tx:#ececec;--mu:#8c8c8c;--hi:hsl(85,100%,33.5%);color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html,body{margin:0;background:var(--p);color:var(--tx);font:13px/1.35 'Instrument Sans',system-ui,'Segoe UI',sans-serif;user-select:none;-webkit-user-select:none}
+button,input,select{font:inherit;color:inherit}
+.b,.ib{background:none;border:1px solid var(--ln);border-radius:6px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:background .12s}
+.b{padding:5px 10px}.ib{width:32px;height:32px;padding:0;flex:none}
+.b:hover,.ib:hover{background:var(--p2)}.b.on,.ib.on{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.b:disabled,.ib:disabled{opacity:.4;cursor:default;background:none}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--tx);outline-offset:2px}
+.ic{display:block;width:18px;height:18px;background:currentColor;-webkit-mask-position:center;-webkit-mask-size:contain;-webkit-mask-repeat:no-repeat}
+.sp{flex:1}.row{display:flex;align-items:center;margin:7px 0}.row>*+*{margin-left:6px}
+label,small,output{color:var(--mu)}output{min-width:4.5em;text-align:right;white-space:nowrap}
+#top{display:flex;align-items:center;padding:10px 12px;border-bottom:1px solid var(--ln)}
+#logo{display:block;height:15px;width:112.8px;background:var(--tx);-webkit-mask:var(--lg) center/contain no-repeat}
+.sec{border-bottom:1px solid var(--ln)}.sh{padding:10px 12px;font-weight:600;cursor:pointer;display:flex;align-items:center}
+.sh::before{content:"";width:6px;height:6px;border:solid var(--mu);border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:-3px 10px 0 2px;transition:transform .15s}
+.sec.c .sh::before{transform:rotate(-45deg);margin-top:0}.sec.c .bd{display:none}.bd{padding:0 12px 10px}
+.seg{display:inline-flex;border:1px solid var(--ln);border-radius:8px;padding:2px}
+.seg button{border:0;border-radius:6px;background:none;padding:4px 10px;cursor:pointer}.seg button+button{margin-left:2px}.seg button:hover{background:var(--p2)}.seg button.on{background:var(--tx);color:var(--bg)}
+select{flex:1;min-width:0;height:32px;background:var(--bg);border:1px solid var(--ln);border-radius:6px;padding:0 8px}
+.ti{width:62px;height:32px;background:var(--bg);border:1px solid var(--ln);border-radius:6px;text-align:center}
+.stp{display:inline-flex;height:32px;border:1px solid var(--ln);border-radius:6px;overflow:hidden;flex:none}.stp button{width:24px;border:0;background:none;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center}.stp button:hover{background:var(--p2)}
+.stp input{width:38px;border:0;border-left:1px solid var(--ln);border-right:1px solid var(--ln);background:var(--bg);text-align:center;padding:0}
+.ic.i-plus,.ic.i-minus{width:12px;height:12px}
+input[type=range]{flex:1;min-width:60px;-webkit-appearance:none;height:16px;background:none}
+input[type=range]::-webkit-slider-runnable-track{height:2px;background:#555}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:12px;border-radius:50%;background:var(--tx);margin-top:-5px}
+.sw{display:inline-flex;align-items:center;cursor:pointer;color:var(--mu)}.sw input{position:absolute;opacity:0;pointer-events:none}
+.sw i{width:26px;height:15px;border-radius:9px;background:#333;position:relative;transition:background .12s;margin-right:8px;flex:none}.sw i::after{content:"";position:absolute;left:2px;top:2px;width:11px;height:11px;border-radius:50%;background:#999;transition:transform .12s}
+.sw input:checked+i{background:var(--tx)}.sw input:checked+i::after{transform:translateX(11px);background:var(--bg)}
+.sub .sh2{display:flex;align-items:center;padding:7px 0;color:var(--mu);font-size:12px;cursor:pointer}.sub .sh2::before{content:"";width:5px;height:5px;border:solid var(--mu);border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:-3px 8px 0 1px;transition:transform .15s}
+.sub.c .sh2::before{transform:rotate(-45deg);margin-top:0}.sub.c .pg{display:none}
+.pg{display:grid;grid-template-columns:1fr 1fr;grid-gap:5px}.pb{flex-direction:column;padding:6px 4px;font-size:12px;text-align:center}
+.pb canvas{width:88px;height:88px;border-radius:6px;border:1px solid #262626;margin-bottom:4px}
+.tl1{margin:6px 0}.tr{display:flex;align-items:center;height:40px;padding:0 4px 0 8px;border:1px solid var(--ln);border-radius:6px;cursor:pointer;margin-bottom:4px}.tr:hover{background:var(--p2)}
+.tr .pn{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tr small{margin:0 6px}.tr .ib{width:26px;height:26px;border:0}.tr .ei{visibility:hidden}.tr:hover .ei{visibility:visible}.tr .ic{width:15px;height:15px}
+#del.arm{background:#5a1d1d;border-color:#a33}
+#status{padding:8px 12px;min-height:2.4em;color:#ff8a7a;font-size:12px}#status.info{color:var(--mu)}
+#ctx{position:fixed;display:none;background:var(--p2);border:1px solid #444;border-radius:8px;padding:4px;z-index:60;min-width:150px}#ctx div{padding:6px 10px;border-radius:5px;cursor:pointer}#ctx div:hover{background:var(--tx);color:var(--bg)}#ctx hr{border:0;border-top:1px solid var(--ln);margin:4px 0}
+#utoast{position:fixed;left:8px;right:8px;bottom:10px;display:flex;flex-wrap:wrap;justify-content:center;z-index:90;pointer-events:none}
+.ut{position:relative;overflow:hidden;background:var(--tx);color:var(--bg);border-radius:7px;padding:4px 4px 7px 11px;margin:3px;display:flex;align-items:center;font-size:12px;pointer-events:auto;opacity:0;transform:translateY(8px);transition:opacity .18s,transform .18s}
+.ut.show{opacity:1;transform:none}.ut span{white-space:nowrap;margin-right:10px}.ut .b{color:var(--bg);border-color:#00000055;padding:1px 9px;font-size:12px;border-radius:5px}
+.ut .upb{position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--bg);opacity:.4;transform-origin:left;animation:upb linear forwards}@keyframes upb{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-thumb{background:#363636;border-radius:10px;border:3px solid transparent;background-clip:content-box}
+/* stile Illustrator: compatto */
+input[type=range]::-webkit-slider-runnable-track{background:#8a8a8a!important}
+:root{--bg:#454545;--p:#535353;--p2:#636363;--ln:#3b3b3b;--tx:#f0f0f0;--mu:#c4c4c4}
+html,body{font:11px/1.3 'Adobe Clean','Source Sans 3','Segoe UI',system-ui,sans-serif}
+.b,.ib{border-radius:3px;border-color:#777}.b{padding:2px 9px;min-height:22px}.ib{width:22px;height:22px}
+.ic{width:14px;height:14px}.ic.i-plus,.ic.i-minus{width:9px;height:9px}
+.row{margin:4px 0}.row>*+*{margin-left:5px}#top{padding:6px 8px}#logo{height:11px;width:82.7px}
+.sh{padding:5px 8px;font-size:11px;background:#4a4a4a}.sh::before{width:5px;height:5px;margin-right:7px}.bd{padding:2px 8px 5px}
+.seg{border-radius:3px;padding:1px}.seg button{border-radius:2px;padding:2px 8px}
+select,.ti,.stp{height:22px;border-radius:3px;border-color:#777}.ti{width:48px}.stp button{width:18px}.stp input{width:30px}
+.sw i{width:22px;height:12px;margin-right:5px}.sw i::after{width:8px;height:8px;top:2px;left:2px}.sw input:checked+i::after{transform:translateX(10px)}
+.pg{grid-gap:3px}.pb{padding:4px 3px;font-size:10px}.pb canvas{width:60px;height:60px;border-radius:2px}
+.sub .sh2{padding:4px 0;font-size:11px}.tr{height:26px;border-radius:3px;margin-bottom:2px}.tr .ib{width:20px;height:20px}
+#status{padding:5px 8px;font-size:11px}
+#ainfo{position:relative;flex:none;width:13px;height:13px;border-radius:50%;background:#999;color:#333;font:700 10px/13px serif;text-align:center;cursor:help}
+#ainfo em{display:none;position:absolute;right:-6px;bottom:18px;width:170px;padding:5px 7px;background:#2b2b2b;color:#fff;border:1px solid #777;border-radius:3px;font:11px/1.3 system-ui,sans-serif;text-align:left;z-index:99}
+#ainfo:hover em,#ainfo:focus em{display:block}
+.pb canvas{border-radius:2px;border:1px solid #777}
+</style></head><body>
+<header id="top"><i id="logo" title="Modulor"></i><span class="sp"></span><small>pannello Illustrator</small></header>
+
+<div class="sec"><div class="sh">Modulo</div><div class="bd">
+ <div class="row"><select id="tile" title="Modulo attivo"></select><button class="ib" id="refresh" title="Aggiorna l'elenco"><i class="ic i-refresh"></i></button><button class="ib" id="del" title="Elimina questo modulo"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 4l8 8M12 4l-8 8"/></svg></button></div>
+ <div class="row"><button class="b on" id="new">Nuovo modulo</button><input class="ti" type="number" id="size" min="20" max="4000" value="200" title="Misura del nuovo modulo"><small>pt</small></div>
+ <div class="row"><label class="sw"><input type="checkbox" id="gon"><i></i>Guide</label><span class="sp"></span><label>Suddivisione</label><div class="stp"><button id="gnm" title="Meno"><i class="ic i-minus"></i></button><input id="gn" value="4" inputmode="numeric"><button id="gnp" title="Più"><i class="ic i-plus"></i></button></div></div>
+</div></div>
+
+<div class="sec"><div class="sh">Pattern</div><div class="bd">
+ <div class="row"><label>Griglia</label><input id="n" type="range" min="1" max="32" value="8"><output id="nv">8 × 8</output></div>
+ <div class="row"><label class="sw"><input type="checkbox" id="ogrid"><i></i>Linee</label><span class="sp"></span><label class="sw" title="Ricostruisce il pattern circa 1,5 s dopo che hai smesso di modificare il disegno nel modulo."><input type="checkbox" id="live"><i></i>Aggiornamento automatico</label><span id="ainfo" tabindex="0" aria-label="Avviso">i<em>Funzione non del tutto stabile, potrebbe causare glitch visivi temporanei</em></span></div>
+ <div class="row"><button class="b" id="gen">Aggiorna</button><button class="b" id="rm">Rimuovi</button><span class="sp"></span><button class="b" id="apply" title="Crea a destra del pattern una copia vera, scollegata, con le parti fuori dal modulo tagliate">Applica</button></div>
+</div></div>
+
+<div class="sec"><div class="sh">Rotazione</div><div class="bd">
+ <div class="row"><div class="seg"><button data-m="presets">Preset</button><button data-m="multi">Multi</button><button data-m="manual">Manuale</button></div><span class="sp"></span><button class="ib" id="eye" title="Anteprime dei preset"><i class="ic i-eyeoff"></i></button></div>
+ <div id="pm">
+  <div class="row"><button class="ib" id="rcw" title="Ruota di 90° in senso orario le celle selezionate nel pattern (R con il pannello attivo, oppure con lo script assegnato a un'Azione: vedi LEGGIMI)"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M12 4l3 3-3 3"/><path d="M15 7H8a4 4 0 0 0 0 8h3"/></svg></button><button class="ib" id="rccw" title="Ruota di 90° in senso antiorario le celle selezionate (Maiusc+R)"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M6 4L3 7l3 3"/><path d="M3 7h7a4 4 0 0 1 0 8H7"/></svg></button><span class="sp"></span><button class="ib" id="rzero" title="Azzera rotazione attuale"><i class="ic i-refresh"></i></button></div>
+  <div class="row"><button class="b" id="msv">Salva rotazione attuale</button></div>
+  <div id="svl" class="tl1"></div>
+  <small>Seleziona le celle nel pattern e ruotale con i pulsanti, R o Maiusc+R.</small>
+ </div>
+ <div id="pmulti"><div class="row"><label>Modulo</label><span class="sp"></span><div class="seg"><button data-j="0" title="In alto a sinistra">↖</button><button data-j="1" title="In alto a destra">↗</button><button data-j="2" title="In basso a sinistra">↙</button><button data-j="3" title="In basso a destra">↘</button></div></div></div>
+ <div id="pl">
+  <div class="row"><label class="sw"><input type="checkbox" id="dirccw"><i></i>Antiorario</label></div>
+  <div id="list"></div>
+ </div>
+</div></div>
+<div id="status"></div>
+<div id="ctx"></div><div id="utoast"></div>
+<script src="main.js"></script>
+</body></html>
